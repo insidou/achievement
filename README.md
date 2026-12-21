@@ -1,7 +1,3 @@
-# Test repository
+# Achievements
 
-Repository used to create public GitHub achievements.
-
-## Pull request achievement test
-
-Pull Shark test 2
+This repository is dedicated exclusively to earning and documenting GitHub profile achievements.
